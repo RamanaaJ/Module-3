@@ -21,10 +21,10 @@ print("8 exists in tuple:", 8 in x)
 ```
 
 ## Sample Output
-
+```
 'n' exists in tuple: True
 8 exists in tuple: True
-
+```
 ## Result
 
 Thus, the Python program to check if the elements 'n' and 8 exist within a given tuple using the in operator was written, executed, and verified successfully.
