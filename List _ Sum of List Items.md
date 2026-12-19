@@ -19,9 +19,9 @@ print("Sum of list items:", total)
 ```
 
 ## Sample Output
-
+```
 Sum of list items: 150
-
+```
 ## Result
 
 Thus, the Python program to calculate the sum of all elements in a list using the sum() function was written, executed, and verified successfully.
