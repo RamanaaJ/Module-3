@@ -26,9 +26,9 @@ else:
 ```
 
 ## Sample Output
-
+```
 'google' is not a palindrome.
-
+```
 ## Result
 
 Thus, the Python program to check whether the string "google" is a palindrome without using built-in palindrome functions was written, executed, and verified successfully.
