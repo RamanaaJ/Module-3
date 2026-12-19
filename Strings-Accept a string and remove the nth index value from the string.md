@@ -33,11 +33,11 @@ print("Modified string:", remove(s))
 ```
 
 ## Sample Output
-
+```
 Enter a string: Python
 Enter the index to remove: 2
 Modified string: Pyhon
-
+```
 ## Result
 
 Thus, the Python program to accept a string and remove the character at a specified index was written, executed, and verified successfully.
