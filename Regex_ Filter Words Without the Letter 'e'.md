@@ -31,9 +31,9 @@ print(l1)
 ```
 
 ## Sample Output
-
+```
 ['goal', 'sit']
-
+```
 ## Result
 
 Thus, the Python program to filter out words that do not contain the letter 'e' using regular expressions was written, executed, and verified successfully.
